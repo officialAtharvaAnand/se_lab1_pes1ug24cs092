@@ -1,0 +1,8 @@
+==== Running parse_score ====
+Enter points won as A-B (e.g. 3-2): Points A and B: (3, 2)
+
+==== Running game_lead ====
+Enter a game score (e.g. 40-30): Lead in Points: 1
+
+==== Running set_spread ====
+Enter games won per set as CSV (e.g. 6,4,7): Spread: 3

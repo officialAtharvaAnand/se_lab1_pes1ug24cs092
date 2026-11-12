@@ -1,0 +1,113 @@
+F.F.F.                                                                   [100%]
+=================================== FAILURES ===================================
+________________________ test_parse_score_never_crashes ________________________
+  + Exception Group Traceback (most recent call last):
+  |   File "/Users/atharvaanand/Documents/Codex/2026-11-03/i-x20/work/se_repo/Lab7/test_processor.py", line 14, in test_parse_score_never_crashes
+  |     @given(INVALID_INPUTS)
+  |                    ^^^
+  |   File "/Users/atharvaanand/Documents/Codex/2026-11-12/te/work/.venv/lib/python3.15/site-packages/hypothesis/core.py", line 1730, in _raise_to_user
+  |     raise the_error_hypothesis_found
+  | ExceptionGroup: Hypothesis found 2 distinct failures in explicit examples. (2 sub-exceptions)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/Users/atharvaanand/Documents/Codex/2026-11-03/i-x20/work/se_repo/Lab7/test_processor.py", line 19, in test_parse_score_never_crashes
+    |     result = parse_score(value)
+    |   File "/Users/atharvaanand/Documents/Codex/2026-11-03/i-x20/work/se_repo/Lab7/processor.py", line 2, in parse_score
+    |     a, b = text.split('-')
+    |            ^^^^^^^^^^
+    | AttributeError: 'NoneType' object has no attribute 'split'
+    | Failing explicit example: test_parse_score_never_crashes(
+    |     value=None,
+    | )
+    +---------------- 2 ----------------
+    | Traceback (most recent call last):
+    |   File "/Users/atharvaanand/Documents/Codex/2026-11-03/i-x20/work/se_repo/Lab7/test_processor.py", line 19, in test_parse_score_never_crashes
+    |     result = parse_score(value)
+    |   File "/Users/atharvaanand/Documents/Codex/2026-11-03/i-x20/work/se_repo/Lab7/processor.py", line 2, in parse_score
+    |     a, b = text.split('-')
+    |     ^^^^
+    | ValueError: not enough values to unpack (expected 2, got 1)
+    | (note: 1 other explicit example also failed with this error; use Verbosity.verbose to view)
+    | Failing explicit example: test_parse_score_never_crashes(
+    |     value='',
+    | )
+    +------------------------------------
+_________________________ test_game_lead_never_crashes _________________________
+  + Exception Group Traceback (most recent call last):
+  |   File "/Users/atharvaanand/Documents/Codex/2026-11-03/i-x20/work/se_repo/Lab7/test_processor.py", line 33, in test_game_lead_never_crashes
+  |     @given(INVALID_INPUTS)
+  |                    ^^^
+  |   File "/Users/atharvaanand/Documents/Codex/2026-11-12/te/work/.venv/lib/python3.15/site-packages/hypothesis/core.py", line 1730, in _raise_to_user
+  |     raise the_error_hypothesis_found
+  | ExceptionGroup: Hypothesis found 3 distinct failures in explicit examples. (3 sub-exceptions)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/Users/atharvaanand/Documents/Codex/2026-11-03/i-x20/work/se_repo/Lab7/test_processor.py", line 38, in test_game_lead_never_crashes
+    |     result = game_lead(value)
+    |   File "/Users/atharvaanand/Documents/Codex/2026-11-03/i-x20/work/se_repo/Lab7/processor.py", line 7, in game_lead
+    |     first, second = text.split('-')
+    |                     ^^^^^^^^^^
+    | AttributeError: 'NoneType' object has no attribute 'split'
+    | Failing explicit example: test_game_lead_never_crashes(
+    |     value=None,
+    | )
+    +---------------- 2 ----------------
+    | Traceback (most recent call last):
+    |   File "/Users/atharvaanand/Documents/Codex/2026-11-03/i-x20/work/se_repo/Lab7/test_processor.py", line 38, in test_game_lead_never_crashes
+    |     result = game_lead(value)
+    |   File "/Users/atharvaanand/Documents/Codex/2026-11-03/i-x20/work/se_repo/Lab7/processor.py", line 7, in game_lead
+    |     first, second = text.split('-')
+    |     ^^^^^^^^^^^^^
+    | ValueError: not enough values to unpack (expected 2, got 1)
+    | Failing explicit example: test_game_lead_never_crashes(
+    |     value='',
+    | )
+    +---------------- 3 ----------------
+    | Traceback (most recent call last):
+    |   File "/Users/atharvaanand/Documents/Codex/2026-11-03/i-x20/work/se_repo/Lab7/test_processor.py", line 38, in test_game_lead_never_crashes
+    |     result = game_lead(value)
+    |   File "/Users/atharvaanand/Documents/Codex/2026-11-03/i-x20/work/se_repo/Lab7/processor.py", line 8, in game_lead
+    |     return points[first] - points[second]
+    |                            ~~~~~~^^^^^^^^
+    | KeyError: 'unknown'
+    | Failing explicit example: test_game_lead_never_crashes(
+    |     value='40-unknown',
+    | )
+    +------------------------------------
+________________________ test_set_spread_never_crashes _________________________
+  + Exception Group Traceback (most recent call last):
+  |   File "/Users/atharvaanand/Documents/Codex/2026-11-03/i-x20/work/se_repo/Lab7/test_processor.py", line 48, in test_set_spread_never_crashes
+  |     @given(INVALID_INPUTS)
+  |                    ^^^
+  |   File "/Users/atharvaanand/Documents/Codex/2026-11-12/te/work/.venv/lib/python3.15/site-packages/hypothesis/core.py", line 1730, in _raise_to_user
+  |     raise the_error_hypothesis_found
+  | ExceptionGroup: Hypothesis found 2 distinct failures in explicit examples. (2 sub-exceptions)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/Users/atharvaanand/Documents/Codex/2026-11-03/i-x20/work/se_repo/Lab7/test_processor.py", line 53, in test_set_spread_never_crashes
+    |     result = set_spread(value)
+    |   File "/Users/atharvaanand/Documents/Codex/2026-11-03/i-x20/work/se_repo/Lab7/processor.py", line 11, in set_spread
+    |     games = [int(g) for g in games_csv.split(',')]
+    |                              ^^^^^^^^^^^^^^^
+    | AttributeError: 'NoneType' object has no attribute 'split'
+    | Failing explicit example: test_set_spread_never_crashes(
+    |     value=None,
+    | )
+    +---------------- 2 ----------------
+    | Traceback (most recent call last):
+    |   File "/Users/atharvaanand/Documents/Codex/2026-11-03/i-x20/work/se_repo/Lab7/test_processor.py", line 53, in test_set_spread_never_crashes
+    |     result = set_spread(value)
+    |   File "/Users/atharvaanand/Documents/Codex/2026-11-03/i-x20/work/se_repo/Lab7/processor.py", line 11, in set_spread
+    |     games = [int(g) for g in games_csv.split(',')]
+    |              ~~~^^^
+    | ValueError: invalid literal for int() with base 10: ''
+    | (note: 1 other explicit example also failed with this error; use Verbosity.verbose to view)
+    | Failing explicit example: test_set_spread_never_crashes(
+    |     value='',
+    | )
+    +------------------------------------
+=========================== short test summary info ============================
+FAILED test_processor.py::test_parse_score_never_crashes - ExceptionGroup: Hy...
+FAILED test_processor.py::test_game_lead_never_crashes - ExceptionGroup: Hypo...
+FAILED test_processor.py::test_set_spread_never_crashes - ExceptionGroup: Hyp...
+3 failed, 3 passed in 2.12s
