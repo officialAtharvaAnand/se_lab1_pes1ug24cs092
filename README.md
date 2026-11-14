@@ -20,6 +20,11 @@ The system maintains on-call rotations, ingests monitoring alerts, routes notifi
 - [UML component diagram](Lab3/Component_Diagram.pdf)
 - [One-page architecture justification](Lab3/Architecture_Justification.pdf)
 
+## Lab 2 Agile Backlog and Jira Sprint
+
+- [Jira submission, live evidence links, backlog, and reflection](Lab2/README.md)
+- [Lab 2 submission PDF](Lab2/Lab2_Report_PES1UG24CS092.pdf)
+
 ## Lab 4 Vibe Coding - Defender Repair
 
 - [Completed Lab 4 code and documentation](Lab-4/README.md)
